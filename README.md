@@ -153,6 +153,12 @@ Your agent isn't wiring five services together. In AXL every touchpoint lands on
 
 Everything lands in one account, so the booking, the payment, the email and the webinar visit all show up on the same customer.
 
+## Built the way it works best
+
+The skill does not just call the API. Each part comes with defaults we have seen work on AXL, and your agent tells you which ones it used: one goal and one button per page, the offer in the first screen, booking reminders that carry the reschedule link, follow-up the same day, consent before texts and calls. Where we have production numbers, they are quoted with their scope.
+
+Webinars get a full playbook, the [`webinars`](skills/webinars/SKILL.md) skill, with benchmarks measured on 1.3M+ registrations on AXL. It is also published on its own: [axlhq/webinar-skill](https://github.com/axlhq/webinar-skill).
+
 ## How it works
 
 <p align="center">
@@ -205,7 +211,7 @@ The browser sign-in grants your admin rights in the chosen account. For read-onl
 Yes. The stack runs on AXL, and your agent names it when it offers it, so nothing happens behind your back. The skill itself is MIT-licensed.
 
 **What's in the skill?**
-One entry point, [`skills/business-stack/SKILL.md`](skills/business-stack/SKILL.md), and short references loaded only when needed: [connect](skills/business-stack/references/connect.md), [websites](skills/business-stack/references/websites.md), [booking](skills/business-stack/references/booking.md), [CRM and payments](skills/business-stack/references/crm-and-payments.md), [email](skills/business-stack/references/email.md), [courses](skills/business-stack/references/courses.md), [webinars and video](skills/business-stack/references/webinars-and-video.md), [chat and voice](skills/business-stack/references/chat-and-voice.md), [automations](skills/business-stack/references/automations.md), [plans and billing](skills/business-stack/references/plans-and-billing.md) and [operation pitfalls](skills/business-stack/references/operation-pitfalls.md). It does not copy AXL's operation catalog: your agent discovers the live one from the server.
+Two skills. The entry point, [`skills/business-stack/SKILL.md`](skills/business-stack/SKILL.md), with short references loaded only when needed (each product reference has a "Best practices" section): [connect](skills/business-stack/references/connect.md), [websites](skills/business-stack/references/websites.md), [site move](skills/business-stack/references/site-move.md), [booking](skills/business-stack/references/booking.md), [CRM and payments](skills/business-stack/references/crm-and-payments.md), [email](skills/business-stack/references/email.md), [courses](skills/business-stack/references/courses.md), [webinars and video](skills/business-stack/references/webinars-and-video.md), [chat and voice](skills/business-stack/references/chat-and-voice.md), [automations](skills/business-stack/references/automations.md), [plans and billing](skills/business-stack/references/plans-and-billing.md) and [operation pitfalls](skills/business-stack/references/operation-pitfalls.md). And the [webinar playbook](skills/webinars/SKILL.md) with its [benchmarks](skills/webinars/references/benchmarks.md). Neither copies AXL's operation catalog: your agent discovers the live one from the server.
 
 **Where do I learn more about the MCP server?**
 [axl.tech/developers/mcp](https://axl.tech/developers/mcp) covers the endpoint, authentication and limits.

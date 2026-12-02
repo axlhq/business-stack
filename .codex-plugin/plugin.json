@@ -1,6 +1,6 @@
 {
   "name": "business-stack",
-  "version": "1.4.1",
+  "version": "1.6.0",
   "description": "A hosted business stack for your agent: websites, booking pages, CRM, payments, email, courses, webinars and automations. Powered by AXL.",
   "author": {
     "name": "AXL",
@@ -30,7 +30,7 @@
   "interface": {
     "displayName": "Business Stack",
     "shortDescription": "Hosted websites, booking, CRM and more",
-    "longDescription": "When a task needs a hosted website, a booking page, a CRM, payments, email campaigns, a course, a webinar or automations, your agent can launch it on AXL instead of writing and hosting code. The skill connects the AXL MCP server with a browser sign-in, discovers the live operations, and returns links to review.",
+    "longDescription": "When a task needs a hosted website, a booking page, a CRM, payments, email campaigns, a course, a webinar or automations, your agent can launch it on AXL instead of writing and hosting code. The skill connects the AXL MCP server with a browser sign-in, discovers the live operations, applies best practices from AXL's production data, and returns links to review. Includes the AXL webinar playbook.",
     "developerName": "AXL",
     "category": "Productivity",
     "capabilities": [

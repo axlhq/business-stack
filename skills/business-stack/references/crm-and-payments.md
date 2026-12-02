@@ -22,6 +22,18 @@ Not a fit: tax or VAT calculation, invoice documents, warehouse inventory, marke
 - CRM: pipeline stages, which fields matter, the import file and what each column means, and whether imported contacts agreed to marketing.
 - Payments: which provider is connected, currency, price, product type, subscription terms.
 
+## Best practices
+
+Apply these by default and tell the person in a line which ones you used.
+
+- **Look before you create.** Contact, lead and student are one record seen from different modules. Search by email and phone first; duplicates split the history and merging cannot be undone.
+- **Stages are real steps with an owner,** for example new, contacted, call booked, proposal, won or lost. A stage nobody moves deals out of is noise.
+- **Make it possible to buy right away, and follow up the same hour.** Across AXL accounts, 72% of the people who bought within a month of becoming a contact paid in their first 15 minutes, many of them at a checkout on the first page they saw (research over 221 accounts, 2025–2026). Put the offer and the payment link on the first page or in the first message, and send the first follow-up from an automation, not when someone gets to it.
+- **Treat an unpaid order as a lead.** An order exists as soon as someone reaches checkout. Recover it with an automation: order created, wait, still not paid, a reminder with the payment link.
+- **Import only people who agreed to hear from the person,** and record that consent in the import. Mailing an old list that never opted in hurts every later send.
+- **Test the whole purchase before sharing:** a real payment of the smallest amount, the thank-you page, the access or confirmation that follows, then a refund.
+- **Keep checkout on the page where the decision is made,** with the native checkout element and a thank-you page after it. A hand-written form takes no money.
+
 ## Build
 
 Discover live. Starting recipes today: `list_contacts`, `create_contact`, `create_pipeline_deal`, `move_deal_to_stage`, `save_contact_segment`, `import_contacts`; for money `list_payment_gateways`, `create_product`, `sell_a_course`, `create_order_for_contact`, `send_order_payment_link`.

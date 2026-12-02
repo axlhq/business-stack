@@ -19,6 +19,19 @@ Ask only for what you cannot infer or default:
 - domain: an existing one, or a platform subdomain for now;
 - live straight away, or a draft to review first.
 
+## Best practices
+
+Apply these by default and tell the person in a line which ones you used.
+
+- **One page, one goal.** One main action, with the same button label in the header, the first screen and the footer. Two different labels for one action read as two choices.
+- **The offer lands in the first screen.** A headline of two lines at most, one sentence under it, the main button visible without scrolling. Logo walls, feature lists and prices go lower down. These are the rules AXL's own page builder follows.
+- **Build for the phone first.** 88% of visitor sessions on AXL sites are on mobile (measured on the platform, August 2026). Check the page at phone width before publishing.
+- **A button says what happens next:** "Book a call", "Get the guide", never "Submit". Phone numbers are tappable links.
+- **Ask for as little as you will use.** Name and email by default; every extra field needs a reason in the follow-up.
+- **Every form gets a thank-you page and a follow-up.** A form on its own only creates the CRM contact. The thank-you page gives the next step (a booking link, a download, a messenger), and the page scenario sends the first message.
+- **Never invent proof.** No made-up testimonials, ratings, client logos, numbers or prices. Leave a marked placeholder and ask the person for the real thing.
+- **Keep it light and findable.** The main content visible within about 2.5 seconds, the page under about 1.6 MB, the first-screen image not lazy-loaded, one H1, a title of 30–60 characters and a description of 70–160, alt text on images. These are the targets of AXL's Site Check (axl.tech/tools/site-check).
+
 ## Build
 
 Discover live. Today the path is `list_sites`, then `create_landing_site` or `create_site_page`, then `edit_site_page_html`, `preview_site_page` and a thank-you page.
